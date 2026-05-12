@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Samuel Atandi">
+    <title>IPQ: Impact of Excessive Gaming | Samuel Atandi</title>
+    <style>
+        :root {
+            --primary-dark: #0f172a;
+            --accent-blue: #38bdf8;
+            --accent-purple: #818cf8;
+            --text-main: #334155;
+            --bg-light: #f1f5f9;
+            --white: #ffffff;
+            --success: #10b981;
+            --danger: #ef4444;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            line-height: 1.8;
+            color: var(--text-main);
+            background-color: var(--bg-light);
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--accent-blue);
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-blue); }
+
+        header {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), 
+                        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 8rem 1rem 6rem;
+            text-align: center;
+        }
+
+        .author-tag {
+            background: var(--accent-blue);
+            color: var(--primary-dark);
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+            display: inline-block;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -50px auto 4rem;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--white);
+            padding: 3.5rem;
+            margin-bottom: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        h2 { 
+            color: var(--primary-dark); 
+            margin-bottom: 1.5rem; 
+            font-size: 1.8rem;
+            border-left: 6px solid var(--accent-blue);
+            padding-left: 15px;
+        }
+
+        .slide-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .card {
+            padding: 25px;
+            border-radius: 12px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+        }
+
+        .card h3 { margin-top: 0; color: var(--primary-dark); }
+
+        .card.good { border-top: 6px solid var(--success); }
+        .card.bad { border-top: 6px solid var(--danger); }
+
+        .verdict-box {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid var(--accent-blue);
+        }
+
+        .verdict-box h2 { color: var(--accent-blue); border: none; padding: 0; }
+
+        .ref-box {
+            background: #f1f5f9;
+            padding: 2rem;
+            border-radius: 12px;
+            font-size: 0.95rem;
+        }
+
+        .ref-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ref-list li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .ref-list li::before {
+            content: "•";
+            color: var(--accent-blue);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .credits-container {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: var(--white);
+            border: 1px solid #cbd5e1;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-align: center;
+            min-width: 200px;
+        }
+
+        .badge strong { display: block; color: var(--primary-dark); font-size: 1.1rem; }
+        .badge span { color: #64748b; font-size: 0.8rem; text-transform: uppercase; }
+
+        footer {
+            background: var(--primary-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#reason">My Reason</a>
+    <a href="#school">School Life</a>
+    <a href="#body">The Body</a>
+    <a href="#data">Research Data</a>
+    <a href="#answer">My Answer</a>
+    <a href="#refs">Credits</a>
+</nav>
+
+<header>
+    <h1>What is the impact of excessive gaming on the teenagers quality of life?</h1>
+    <div class="author-tag">By Samuel Atandi</div>
+</header>
+
+<div class="container">
+
+    <section id="reason">
+        <h2>My Reason</h2>
+        <p>I choose this topic because I feel like excessive gaming can really make someone's life go bad, their health go bad, and I would really like to warn people about this problem.</p>
+        <p>Gaming affects us in an obvious way that you gamers might not see or notice. A lot of gaming does a lot to your quality of life in certain ways like school life or even physical activities.</p>
+    </section>
+
+    <section id="school">
+        <h2>Impact on School Life</h2>
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=800" alt="Student studying" class="slide-img">
+        <p>Gaming a lot ruins your grades by taking you away from studying, sleep, and homework. This can lead to:</p>
+        <ul>
+            <li>Lower concentration in class.</li>
+            <li>Constant tiredness.</li>
+            <li>Less time spent on personal growth and academic success.</li>
+        </ul>
+    </section>
+
+    <section id="body">
+        <h2>How it affects the Body</h2>
+        <p>Gaming can affect the body in both a good and bad way. It is important to look at both sides of the screen:</p>
+        <div class="impact-grid">
+            <div class="card good">
+                <h3>The Good Side</h3>
+                <ul>
+                    <li>Hand-eye coordination</li>
+                    <li>Fast reaction times</li>
+                    <li>Fast decision making</li>
+                    <li>Problem solving skills</li>
+                </ul>
+            </div>
+            <div class="card bad">
+                <h3>The Dark Side</h3>
+                <ul>
+                    <li>Eye strain</li>
+                    <li>Headaches</li>
+                    <li>Poor posture</li>
+                    <li>Stiff neck</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="data">
+        <h2>Research & Data</h2>
+        <p>Based on findings from <strong>ResearchGate</strong>, non-gamers' grades are often far better, and academic results get worse the more hours a teenager plays.</p>
+        <p>Further data from <strong>Brown University Archived News</strong> shows that while small perks like faster reaction time exist, they do not outweigh the negative impact of excessive hours on productivity.</p>
+    </section>
+
+    <section id="answer">
+        <div class="verdict-box">
+            <h2>So, what is my answer?</h2>
+            <p>My answer is that excessive gaming affects your life in both negative and positive ways in terms of health, school life, outside school life, activities, and productivity.</p>
+            <p><strong>Is gaming bad?</strong> Not at all. It is just the way you use your time. Do you sit down the whole day, or do you balance between school, socializing, and hobbies?</p>
+        </div>
+    </section>
+
+    <section id="refs">
+        <h2>References & Credits</h2>
+        <div class="ref-box">
+            <ul class="ref-list">
+                <li><strong>ResearchGate:</strong> Data regarding gaming hours vs. academic performance.</li>
+                <li><strong>Brown University:</strong> Archived news regarding cognitive benefits and reaction times.</li>
+                <li><strong>Slidesgo:</strong> Presentation template "Notebook Lesson XL".</li>
+                <li><strong>Unsplash:</strong> Thematic photography for educational purposes.</li>
+            </ul>
+
+            <div class="credits-container">
+                <div class="badge">
+                    <span>Lead Researcher & Author</span>
+                    <strong>Samuel Atandi</strong>
+                </div>
+                <div class="badge">
+                    <span>Technical AI Assistant</span>
+                    <strong>Gemini (Google)</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p><strong>Samuel Atandi</strong> | IPQ Research 2026</p>
+    <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 10px;">Created with technical assistance from Gemini AI</p>
+</footer>
+
+</body>
+</html>
